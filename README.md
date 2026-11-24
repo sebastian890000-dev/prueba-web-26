@@ -1,1 +1,1 @@
-Nuevo archivo para instalar git
+Nuevo archivo para especificacion de la pagina
